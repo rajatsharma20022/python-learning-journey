@@ -1,4 +1,4 @@
-# 🐍 Python Learning Journey
+# 🐍 Python Learning Journey(REVISION TO BE PRECISE)
 
 ### From Python Fundamentals to Object-Oriented Programming & Data Analytics
 
